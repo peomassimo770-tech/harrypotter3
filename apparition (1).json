@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ {"item": "minecraft:ender_pearl"}, {"item": "minecraft:ink_sac"} ],
+  "result": { "item": "hpmod:apparition" }
+}
